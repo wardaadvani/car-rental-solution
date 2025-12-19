@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drivio - Car Rental Solution</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top p-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="#">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4H12C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20H4V4Z" stroke="white" stroke-width="2.5"/>
+                        <path d="M4 12H12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                Drivio
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon bg-light rounded"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav bg-nav-pill px-4 py-2 rounded-pill">
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#">Services</a></li>
+                </ul>
+            </div>
+            
+            <div class="d-none d-lg-flex align-items-center gap-3">
+                <a href="#" class="text-white text-decoration-none fw-medium">Log in</a>
+                <a href="#" class="btn btn-primary rounded-pill px-4">Sign up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex flex-column align-items-center justify-content-center text-center pt-5">
+        
+        <!-- Background Elements -->
+        <div class="bg-glow-top"></div>
+
+        <div class="container mt-5 pt-5 content-wrapper">
+            <div class="badge-pill mb-4 fade-in-up">
+                Wellcome to Drivio your Car Rental Solution
+            </div>
+            
+            <h1 class="display-3 fw-bold text-white mb-4 hero-title fade-in-up delay-1">
+                Find the Right<br>
+                Car for <span class="text-gradient">Every Journey</span>
+            </h1>
+            
+            <p class="lead text-white-50 mb-5 mx-auto fade-in-up delay-2" style="max-width: 600px;">
+                Whether you're planning a weekend getaway, a business trip, or just need a ride around town, our car rental service makes it simple and stress-free.
+            </p>
+            
+            <div class="d-flex justify-content-center gap-3 mb-5 fade-in-up delay-3">
+                <a href="#" class="btn btn-primary btn-lg rounded-pill px-5">Book Rental</a>
+                <a href="#" class="btn btn-outline-light btn-lg rounded-pill px-5">Learn more</a>
+            </div>
+
+            <!-- Dashboard Preview -->
+            <div class="dashboard-preview mt-4 fade-in-up delay-4 position-relative">
+                <div class="dashboard-glow"></div>
+                <img src="dashboard.png" alt="Car Rental Dashboard" class="img-fluid rounded-4 shadow-lg dashboard-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="text-white fw-bold mb-4">About The Project</h2>
+                    <div class="logo-large mb-4 opacity-25">
+                         <svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H12C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20H4V4Z" stroke="white" stroke-width="2.5"/>
+                            <path d="M4 12H12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <p class="lead text-white lh-base">
+                        Create a <span class="text-white fw-bold">user-focused landing page</span> that showcases Drivio's fast, reliable, and digital-first rental <span class="text-white-50">experience</span>, driving users to book their next car with confidence.
+                    </p>
+                    <p class="text-white-50 mb-5">
+                        A sleek landing page designed for Drivio, showcasing fast booking, reliable service, and seamless digital convenience for modern drivers.
+                    </p>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                         <div class="bg-dark-lighter p-1 rounded-circle">
+                            <!-- Placeholder avatar -->
+                            <div style="width: 40px; height: 40px; background-color: #555; border-radius: 50%;"></div>
+                         </div>
+                         <div>
+                             <div class="text-white fw-medium">Michel Carlio</div>
+                             <div class="text-white-50 small">Project Manager</div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Info Section -->
+    <section class="py-5 bg-dark-lighter">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5 class="text-white mb-4">Project Info</h5>
+            <div class="mb-3">
+              <div class="text-white-50 small">Project</div>
+              <div class="text-white">Car Rental Service</div>
+            </div>
+            <div class="mb-3">
+              <div class="text-white-50 small">Category</div>
+              <div class="text-white">SaaS</div>
+            </div>
+            <div>
+              <div class="text-white-50 small">Designed by</div>
+              <div class="text-white">UX Crate</div>
+            </div>
+          </div>
+          <div class="col-md-8 d-flex align-items-center justify-content-end gap-3 flex-wrap">
+             <span class="badge rounded-pill border border-secondary p-3 text-white fw-normal">D Case Study</span>
+             <span class="badge rounded-pill border border-secondary p-3 text-white fw-normal">Branding</span>
+             <span class="badge rounded-pill border border-secondary p-3 text-white fw-normal">Web Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
